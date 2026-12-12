@@ -16,7 +16,7 @@ sqlmodel = "^0.0.50"
 uvicorn = "^0.56.0"
 
 [tool.poetry.group.dev.dependencies]
-faker = "^40.63.0"
+faker = "^40.69.0"
 httpx = "^0.29.0"
 python-slugify = "^9.2.1"
 
