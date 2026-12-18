@@ -13,7 +13,7 @@ packages = [
 python = "^3.11"
 fastapi = "^0.168.1"
 sqlmodel = "^0.0.50"
-uvicorn = "^0.56.0"
+uvicorn = "^0.57.0"
 
 [tool.poetry.group.dev.dependencies]
 faker = "^40.69.0"
