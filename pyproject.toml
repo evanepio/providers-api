@@ -11,7 +11,7 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.11"
-fastapi = "^0.168.1"
+fastapi = "^0.168.4"
 sqlmodel = "^0.0.51"
 uvicorn = "^0.58.0"
 
